@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/static/js/main.bbdb11bc.js",
+    "index.html": "/index.html",
+    "main.bbdb11bc.js.map": "/static/js/main.bbdb11bc.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.bbdb11bc.js"
+  ]
+}
